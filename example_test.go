@@ -23,7 +23,7 @@ func ExampleNewDecrypter() {
 	// real.) If you want to convert a passphrase to a key, use a suitable
 	// package like bcrypt or scrypt.
 	key, _ := hex.DecodeString("6368616e676520746869732070617373")
-	ciphertext, _ := hex.DecodeString("73c86d43a9d700a253a96c85b0f6b03ac9792e0e757f869cca306bd3cba1c62b")
+	ciphertext, _ := hex.DecodeString("f42512e1e4039213bd449ba47faa1b74")
 
 	block, err := aes.NewCipher(key)
 	if err != nil {
