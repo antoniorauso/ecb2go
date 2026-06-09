@@ -1,0 +1,9 @@
+version: "2"
+linters:
+  exclusions:
+    warn-unused: true
+    rules:
+      - path: '(internal/cryptotest/blockmode|ecb_test)\.go'
+        linters:
+          - errcheck
+        text: 'rng\.Read'
